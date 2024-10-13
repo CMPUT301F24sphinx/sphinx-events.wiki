@@ -1,1 +1,2 @@
-![SphinxEventsProject](https://github.com/user-attachments/assets/51c39a1a-43c2-4c68-999d-f992163cad1c)
+
+![SphinxEventsProject](https://github.com/user-attachments/assets/0fb72fa4-d10a-4602-ba64-5658406dd7ee)
