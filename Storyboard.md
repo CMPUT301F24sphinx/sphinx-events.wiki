@@ -1,6 +1,6 @@
 ## Entrant profile and facility management
 
-![SphinxEvents - Entrant (1)](https://github.com/user-attachments/assets/25dab0df-7cb2-49f0-8090-7cd637108fe8)
+![SphinxEvents - Entrant (3)](https://github.com/user-attachments/assets/a6b7506c-7a55-4279-ba35-aa200824f56f)
 
 ## Entrant event joining and leaving
 
