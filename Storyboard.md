@@ -4,8 +4,14 @@
 
 ## Entrant event joining and leaving
 
-![SphinxEvents - Entrant (2)](https://github.com/user-attachments/assets/acc61450-6e74-4927-a2df-eebbf7742ebe)
+![SphinxEvents - Entrant (2)](https://github.com/user-attachments/assets/78933b62-b571-4ab6-b237-05242ef6bdcd)
 
 ## Entrant view notifications, accept or decline lottery
 
-![SphinxEvents - Entrant (3)](https://github.com/user-attachments/assets/56902701-b920-40ea-b65c-11ccff87ad97)
+![SphinxEvents - Entrant (1)](https://github.com/user-attachments/assets/4d65a497-b4cd-4299-bbe1-3ac1b8edfc40)
+
+
+
+
+
+
