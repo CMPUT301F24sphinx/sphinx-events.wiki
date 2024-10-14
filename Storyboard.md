@@ -36,7 +36,7 @@
 
 ## Admin searching, viewing, and deleting event
 
-
+![SphinxEvents - Admin (2)](https://github.com/user-attachments/assets/ed162d06-3f10-4e46-8f7c-6357af0a9054)
 
 
 
