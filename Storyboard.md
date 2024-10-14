@@ -38,9 +38,13 @@
 
 ![SphinxEvents - Admin (2)](https://github.com/user-attachments/assets/ed162d06-3f10-4e46-8f7c-6357af0a9054)
 
+## Admin searching, viewing, and deleting user profile
 
+![Admin #2 (1)](https://github.com/user-attachments/assets/31698e7c-b90b-465a-abbc-a364dad1adc9)
 
+# Admin browsing and deleting images
 
+![Admin #2](https://github.com/user-attachments/assets/74b40303-22f0-4585-bd90-a6e1aeb31079)
 
 
 
