@@ -10,6 +10,11 @@
 
 ![SphinxEvents - Entrant (1)](https://github.com/user-attachments/assets/de19c03b-fe47-4811-9ca3-ae27309cf69e)
 
+## Organizer adding event
+
+![SphinxEvents - Organizer](https://github.com/user-attachments/assets/1e395872-3c59-4c1b-98df-25fc7f8ad817)
+
+
 
 
 
