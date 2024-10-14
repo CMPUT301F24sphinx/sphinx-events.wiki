@@ -8,7 +8,8 @@
 
 ## Entrant view notifications, accept or decline lottery
 
-![SphinxEvents - Entrant](https://github.com/user-attachments/assets/0b0537ad-457d-4950-8126-e8c256f5de21)
+![SphinxEvents - Entrant (1)](https://github.com/user-attachments/assets/de19c03b-fe47-4811-9ca3-ae27309cf69e)
+
 
 
 
