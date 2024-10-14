@@ -1,6 +1,10 @@
-## Entrant profile and facility management
+## User editing profile
 
-![SphinxEvents - Entrant (3)](https://github.com/user-attachments/assets/a6b7506c-7a55-4279-ba35-aa200824f56f)
+![Entrant #2](https://github.com/user-attachments/assets/16a20b6f-542a-4e7a-b4a1-a627e4d6378d)
+
+## User adding facility to their profile and becoming an organizer
+
+![Entrant #2 (1)](https://github.com/user-attachments/assets/5503c905-083d-4763-8743-3aad587a2ea8)
 
 ## Entrant event joining and leaving
 
