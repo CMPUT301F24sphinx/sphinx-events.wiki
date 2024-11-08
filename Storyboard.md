@@ -29,7 +29,7 @@
 
 ## Admin searching, viewing, and deleting facility
 
-![SphinxEvents - Admin (1)](https://github.com/user-attachments/assets/3a2c639b-36d5-4c0d-b6bb-fe19da721604)
+![SphinxEvents - Admin](https://github.com/user-attachments/assets/262524bf-a275-4362-a24e-9b0d26154a38)
 
 ## Admin searching, viewing, and deleting event
 
