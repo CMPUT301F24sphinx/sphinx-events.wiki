@@ -37,7 +37,7 @@
 
 ## Admin searching, viewing, and deleting user profile
 
-![Admin #2](https://github.com/user-attachments/assets/325b51fd-e7c2-4acf-98f5-20094bc13621)
+![Admin #2](https://github.com/user-attachments/assets/8553d479-749e-46fd-9a2f-74e95160e5f7)
 
 # Admin browsing and deleting images
 
