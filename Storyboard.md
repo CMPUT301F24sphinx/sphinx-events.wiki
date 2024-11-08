@@ -39,7 +39,7 @@
 
 ![Admin #2](https://github.com/user-attachments/assets/8553d479-749e-46fd-9a2f-74e95160e5f7)
 
-# Admin browsing and deleting images
+## Admin browsing and deleting images
 
 ![Admin #2 (2)](https://github.com/user-attachments/assets/08d05fe4-28a2-4964-b9b7-8a2e9e25106d)
 
