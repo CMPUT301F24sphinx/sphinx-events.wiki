@@ -27,10 +27,6 @@
 
 ![SphinxEvents - Organizer (1)](https://github.com/user-attachments/assets/293aae4f-4f84-48ce-b0bb-292da0c461c7)
 
-## Admin searching with no filters
-
-![SphinxEvents - Admin](https://github.com/user-attachments/assets/9ecf812b-9091-4149-a830-960e18a0aebd)
-
 ## Admin searching, viewing, and deleting facility
 
 ![SphinxEvents - Admin (1)](https://github.com/user-attachments/assets/3a2c639b-36d5-4c0d-b6bb-fe19da721604)
