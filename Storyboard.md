@@ -1,10 +1,11 @@
+
 ## User editing profile
 
-![Entrant #2](https://github.com/user-attachments/assets/16a20b6f-542a-4e7a-b4a1-a627e4d6378d)
+![ManageProfile](https://github.com/user-attachments/assets/2d8eb096-a6c2-47f2-a922-47651b62e334)
 
 ## User adding facility to their profile and becoming an organizer
 
-![Entrant #2 (1)](https://github.com/user-attachments/assets/5503c905-083d-4763-8743-3aad587a2ea8)
+![ManageFacility](https://github.com/user-attachments/assets/17b74311-6f6c-4d42-a221-bf75f539252a)
 
 ## Entrant event joining and leaving
 
@@ -16,7 +17,7 @@
 
 ## Organizer adding event
 
-![SphinxEvents - Organizer](https://github.com/user-attachments/assets/1e395872-3c59-4c1b-98df-25fc7f8ad817)
+![CreateEvent](https://github.com/user-attachments/assets/ce6c02f9-4633-4ddb-93e6-72a185f60516)
 
 ## Organizer viewing/editing event where lottery has not been drawn yet
 
