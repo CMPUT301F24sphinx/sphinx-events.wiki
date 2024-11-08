@@ -41,8 +41,9 @@
 
 # Admin browsing and deleting images
 
-![Admin #2](https://github.com/user-attachments/assets/74b40303-22f0-4585-bd90-a6e1aeb31079)
+![Admin #2 (1)](https://github.com/user-attachments/assets/f8256bbf-6d6b-4fed-8cdc-7de9cd8dc14d)
 
+![Admin #2 (2)](https://github.com/user-attachments/assets/08d05fe4-28a2-4964-b9b7-8a2e9e25106d)
 
 
 
