@@ -12,3 +12,9 @@ Manage Facility UML Diagram
 Admin Browsing and Deleting Facility UML Diagram
 
 <img width="978" alt="AdminBrowsFacilityUML" src="https://github.com/user-attachments/assets/00b548fd-c89e-425b-97c6-3e7c4947856c">
+
+
+Admin Browsing and Deleting Profile UML Diagram
+
+<img width="918" alt="AdminProfileUML" src="https://github.com/user-attachments/assets/df95b299-b0fb-4f23-9591-1e34d4ecfabd">
+
