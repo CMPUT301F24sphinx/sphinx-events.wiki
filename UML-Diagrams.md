@@ -22,3 +22,8 @@ Notifications System UML Diagram
 
 <img width="933" alt="Screenshot 2024-12-02 at 3 52 11 PM" src="https://github.com/user-attachments/assets/5c542f05-178c-43cc-9dcb-abfd521ddce8">
 
+Scanning and Viewing/Joining an Event
+
+![ViewEnteredEventUML](https://github.com/user-attachments/assets/343b4404-70bc-4e18-81f6-53adbb190074)
+
+
