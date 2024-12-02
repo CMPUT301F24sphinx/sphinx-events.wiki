@@ -22,7 +22,7 @@
 
 ## Organizer viewing/editing event where lottery has not been drawn yet
 
-![SphinxEvents - Organizer](https://github.com/user-attachments/assets/7acf6767-1f1d-4f27-9071-7c6e41815ce5)
+![SphinxEvents - Organizer](https://github.com/user-attachments/assets/704d0904-c796-452d-8da2-e58290feb9c3)
 
 ## Organizer managing event where lottery has occurred
 
