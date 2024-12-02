@@ -20,7 +20,7 @@ Admin Browsing and Deleting Profile UML Diagram
 
 Notifications System UML Diagram
 
-<img width="933" alt="Screenshot 2024-12-02 at 3 52 11 PM" src="https://github.com/user-attachments/assets/5c542f05-178c-43cc-9dcb-abfd521ddce8">
+<img width="869" alt="Screenshot 2024-12-02 at 4 01 25 PM" src="https://github.com/user-attachments/assets/a138df45-0990-4b0f-a5ad-b11ec39b7bd3">
 
 Scanning and Viewing/Joining an Event
 
