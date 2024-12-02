@@ -30,20 +30,17 @@
 ![SphinxEvents - Organizer (2)](https://github.com/user-attachments/assets/4aa6e2ed-3be0-495c-9e6e-8c7f317176a0)
 
 ## Admin searching, viewing, and deleting facility
-
-![SphinxEvents - Admin](https://github.com/user-attachments/assets/e564c630-6964-405d-b935-d1b7292e53d8)
+<img width="1836" alt="SphinxEvents - Admin@2x" src="https://github.com/user-attachments/assets/b5a9726e-2a59-4de0-893b-3564f76f2bb5">
 
 ## Admin searching, viewing, and deleting event
-![SphinxEvents - Admin (1)](https://github.com/user-attachments/assets/935765bd-ae18-4eed-8bb2-07b9a3f7fc35)
+
+![SphinxEvents - Admin (2)](https://github.com/user-attachments/assets/16d237ef-aa27-4ecf-a9cb-2569e8613b8f)
 
 
 ## Admin searching, viewing, and deleting user profile
 
-![Admin #2](https://github.com/user-attachments/assets/8553d479-749e-46fd-9a2f-74e95160e5f7)
 
-## Admin browsing and deleting images
-
-![Admin #2 (2)](https://github.com/user-attachments/assets/08d05fe4-28a2-4964-b9b7-8a2e9e25106d)
+![Admin #2 (1)](https://github.com/user-attachments/assets/bfb655b7-650a-42c4-a3cf-1b8cde1d8854)
 
 
 
