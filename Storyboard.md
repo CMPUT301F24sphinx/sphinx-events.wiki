@@ -27,7 +27,7 @@
 
 ## Organizer managing event where lottery has occurred
 
-![SphinxEvents - Organizer (1)](https://github.com/user-attachments/assets/293aae4f-4f84-48ce-b0bb-292da0c461c7)
+![SphinxEvents - Organizer (2)](https://github.com/user-attachments/assets/4aa6e2ed-3be0-495c-9e6e-8c7f317176a0)
 
 ## Admin searching, viewing, and deleting facility
 
