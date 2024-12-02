@@ -8,9 +8,13 @@
 
 ![Entrant #2 (1)](https://github.com/user-attachments/assets/0a1572cc-899f-49d8-a1e4-b9f959bec55e)
 
-## Entrant event joining and leaving
+## Entrant event joining and leaving waiting list
 
 ![SphinxEvents - Entrant (2)](https://github.com/user-attachments/assets/78933b62-b571-4ab6-b237-05242ef6bdcd)
+
+## Entrant accepting or declining lottery win
+
+![Untitled (1)](https://github.com/user-attachments/assets/34cf97de-1088-486a-b539-534b5078ff99)
 
 ## Organizer adding event
 
