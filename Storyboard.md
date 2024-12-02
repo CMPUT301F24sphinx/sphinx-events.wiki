@@ -6,7 +6,7 @@
 
 ## User adding facility to their profile and becoming an organizer
 
-![ManageFacility](https://github.com/user-attachments/assets/17b74311-6f6c-4d42-a221-bf75f539252a)
+![Entrant #2 (1)](https://github.com/user-attachments/assets/0a1572cc-899f-49d8-a1e4-b9f959bec55e)
 
 ## Entrant event joining and leaving
 
