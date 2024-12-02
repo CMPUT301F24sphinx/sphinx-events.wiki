@@ -30,7 +30,7 @@
 
 ## Admin searching, viewing, and deleting facility
 
-![SphinxEvents - Admin](https://github.com/user-attachments/assets/08b383ea-a85f-43a6-8b47-c3111dc95ec1)
+![SphinxEvents - Admin](https://github.com/user-attachments/assets/e564c630-6964-405d-b935-d1b7292e53d8)
 
 ## Admin searching, viewing, and deleting event
 
