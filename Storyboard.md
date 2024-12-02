@@ -1,7 +1,8 @@
 
 ## User editing profile
 
-![ManageProfile](https://github.com/user-attachments/assets/2d8eb096-a6c2-47f2-a922-47651b62e334)
+![Entrant #2](https://github.com/user-attachments/assets/94a59382-c320-45fb-8088-fe5a5f255169)
+
 
 ## User adding facility to their profile and becoming an organizer
 
