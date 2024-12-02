@@ -26,4 +26,5 @@ Scanning and Viewing/Joining an Event
 
 ![ViewEnteredEventUML](https://github.com/user-attachments/assets/343b4404-70bc-4e18-81f6-53adbb190074)
 
+<img width="1205" alt="Screenshot 2024-12-02 at 4 43 21 PM" src="https://github.com/user-attachments/assets/e2843881-01df-44e6-b3bb-cfd04a18bbc8">
 
