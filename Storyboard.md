@@ -33,8 +33,8 @@
 ![SphinxEvents - Admin](https://github.com/user-attachments/assets/e564c630-6964-405d-b935-d1b7292e53d8)
 
 ## Admin searching, viewing, and deleting event
+![SphinxEvents - Admin (1)](https://github.com/user-attachments/assets/935765bd-ae18-4eed-8bb2-07b9a3f7fc35)
 
-![SphinxEvents - Admin (1)](https://github.com/user-attachments/assets/49a86d4d-4d12-4b46-a1a5-b0d18ee31b88)
 
 ## Admin searching, viewing, and deleting user profile
 
