@@ -19,8 +19,7 @@ Admin Browsing and Deleting Profile UML Diagram
 <img width="918" alt="AdminProfileUML" src="https://github.com/user-attachments/assets/df95b299-b0fb-4f23-9591-1e34d4ecfabd">
 
 Admin Browsing and Deleting Events UML Diagram
-
-<img width="918" alt="AdminEventsUML" src="https://drive.google.com/file/d/1f3qnAJ9iFqglZkrPwfqsixoJMoz_SS1j/view?usp=drive_link">
+![AdminEventsSearchDeleteUML drawio](https://github.com/user-attachments/assets/a341471c-3d89-4dfd-872c-bc75a4a3b354)
 
 Notifications System UML Diagram
 
