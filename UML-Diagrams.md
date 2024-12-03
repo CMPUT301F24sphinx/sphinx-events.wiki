@@ -25,6 +25,10 @@ Notifications System UML Diagram
 
 <img width="869" alt="Screenshot 2024-12-02 at 4 01 25 PM" src="https://github.com/user-attachments/assets/a138df45-0990-4b0f-a5ad-b11ec39b7bd3">
 
+Creating Event and QR Code
+<img width="917" alt="Screenshot 2024-12-02 at 8 22 09 PM" src="https://github.com/user-attachments/assets/a5c7c27c-29fe-472c-a701-14faebc9dd7c">
+
+
 Scanning and Viewing/Joining an Event
 
 ![ViewEnteredEventUML](https://github.com/user-attachments/assets/343b4404-70bc-4e18-81f6-53adbb190074)
